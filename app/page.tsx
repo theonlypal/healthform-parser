@@ -140,6 +140,9 @@ export default function Home(): JSX.Element {
         <footer className="mt-12 sm:mt-16 text-center text-sm text-gray-500">
           <p>Built for Helpcare AI - Healthcare Automation Platform</p>
           <p className="mt-2">Supports PDF and image formats (JPEG, PNG) up to 4.5MB</p>
+          <p className="mt-3 text-gray-600">
+            Made by <a href="https://rayanpal.tech" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 font-medium">Rayan Pal</a>
+          </p>
         </footer>
       </div>
     </div>

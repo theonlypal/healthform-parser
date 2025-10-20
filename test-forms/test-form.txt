@@ -1,0 +1,24 @@
+PATIENT INTAKE FORM
+
+Patient Information:
+Name: John Doe
+Date of Birth: 01/15/1985
+Gender: Male
+Address: 123 Main St, San Diego, CA 92101
+Phone: (555) 123-4567
+Email: john.doe@email.com
+
+Insurance Information:
+Provider: Blue Cross Blue Shield
+Policy Number: BC123456789
+Group Number: GRP-9876
+
+Medical History:
+Current Medications: Lisinopril 10mg, Metformin 500mg
+Allergies: Penicillin, Shellfish
+Medical Conditions: Hypertension, Type 2 Diabetes
+
+Emergency Contact:
+Name: Jane Doe
+Phone: (555) 987-6543
+Relationship: Spouse

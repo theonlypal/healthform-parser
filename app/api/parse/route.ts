@@ -116,6 +116,9 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     );
   } catch (error) {
     console.error('Unexpected error in parse API:', error);
+    if (error instanceof Error) {
+      console.error('Error stack:', error.stack);
+    }
 
     return NextResponse.json(
       {
